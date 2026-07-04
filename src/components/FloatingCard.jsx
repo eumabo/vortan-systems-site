@@ -34,7 +34,7 @@ export default function FloatingCard({
         ...style,
         boxShadow: `0 4px 0 rgba(255,255,255,0.03) inset, 0 ${34 + depth * 8}px ${70 + depth * 10}px -22px rgba(0,0,0,${
           0.6 + depth * 0.05
-        }), 0 0 ${26 + depth * 7}px -12px rgba(224,190,121,${0.15 + depth * 0.04})`,
+        }), 0 0 ${26 + depth * 7}px -12px rgba(255,204,51,${0.15 + depth * 0.04})`,
       }}
       className={`absolute rounded-[18px] border border-white/[0.12] bg-gradient-to-br from-white/[0.09] to-white/[0.03] backdrop-blur-2xl ${className}`}
     >
@@ -58,7 +58,7 @@ export default function FloatingCard({
       >
         {/* Soft gold light bleeding from the edge nearest the screen — the "emission" cue */}
         <div
-          className={`absolute w-28 h-28 pointer-events-none -z-10 opacity-60 blur-[18px] rounded-full bg-[radial-gradient(ellipse,rgba(224,190,121,0.4),transparent_70%)] ${beamPosition}`}
+          className={`absolute w-28 h-28 pointer-events-none -z-10 opacity-60 blur-[18px] rounded-full bg-[radial-gradient(ellipse,rgba(255,204,51,0.4),transparent_70%)] ${beamPosition}`}
         />
         {children}
       </motion.div>

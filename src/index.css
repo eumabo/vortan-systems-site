@@ -19,7 +19,7 @@ body {
 
 ::selection {
   background: rgba(201, 162, 76, 0.35);
-  color: #FBF4E2;
+  color: #FFF4C7;
 }
 
 /* Subtle film-grain overlay used across the hero for a cinematic, non-flat black */
@@ -48,12 +48,12 @@ body {
 .text-gold-metal {
   background: linear-gradient(
     115deg,
-    #fff6de 0%,
-    #e8ce8f 22%,
-    #c9a24c 45%,
-    #4a3618 60%,
-    #e8ce8f 78%,
-    #fff6de 100%
+    #fff4c7 0%,
+    #ffd84d 22%,
+    #e8a800 45%,
+    #2b1800 60%,
+    #ffd15a 78%,
+    #fff4c7 100%
   );
   background-size: 220% 100%;
   -webkit-background-clip: text;
@@ -73,7 +73,7 @@ body {
 
 button:focus-visible,
 a:focus-visible {
-  outline: 2px solid #C9A24C;
+  outline: 2px solid #D99500;
   outline-offset: 3px;
 }
 

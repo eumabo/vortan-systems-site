@@ -26,7 +26,7 @@ export default function GoldParticles({ className = '' }) {
             left: `${p.left}%`,
             animationDuration: `${p.duration}s`,
             animationDelay: `${p.delay}s`,
-            boxShadow: '0 0 6px 1px rgba(201,162,76,0.6)',
+            boxShadow: '0 0 6px 1px rgba(217,149,0,0.6)',
           }}
         />
       ))}

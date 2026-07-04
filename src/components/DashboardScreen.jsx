@@ -249,7 +249,7 @@ function Sidebar() {
           key={k}
           className={`w-5 h-5 rounded-md ${
             i === 0
-              ? 'bg-gradient-to-br from-gold-100/20 to-gold-700/15 shadow-[inset_0_0_0_1px_rgba(224,190,121,0.35),0_0_10px_-2px_rgba(224,190,121,0.4)]'
+              ? 'bg-gradient-to-br from-gold-100/20 to-gold-700/15 shadow-[inset_0_0_0_1px_rgba(255,204,51,0.35),0_0_10px_-2px_rgba(255,204,51,0.4)]'
               : 'bg-white/[0.04]'
           }`}
           animate={i === 0 && !shouldReduceMotion ? { opacity: [1, 0.82, 1] } : {}}

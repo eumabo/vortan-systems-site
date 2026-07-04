@@ -46,7 +46,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: d(0.4) }}
             className="inline-flex items-center gap-2.5 mb-[30px] pl-2.5 pr-3.5 py-[7px] rounded-full border border-gold-300/20 bg-gradient-to-b from-gold-300/[0.08] to-gold-300/[0.02]"
           >
-            <span className="w-1.5 h-1.5 rounded-full bg-gold-300 shadow-[0_0_8px_1px_rgba(224,190,121,0.7)] animate-pulse" />
+            <span className="w-1.5 h-1.5 rounded-full bg-gold-300 shadow-[0_0_8px_1px_rgba(255,204,51,0.7)] animate-pulse" />
             <span className="text-[11px] tracking-[0.06em] uppercase text-gold-100 font-mono">Sistema de gestão para oficinas</span>
           </motion.div>
 
@@ -80,22 +80,24 @@ export default function Hero() {
             transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1], delay: d(1.2) }}
             className="mt-[42px] flex flex-col sm:flex-row gap-4"
           >
-            <button
-              type="button"
-              className="rounded-full px-[26px] py-[15px] text-[13.5px] font-semibold text-[#241804] bg-gold-metal
-                shadow-[0_1px_0_rgba(255,255,255,0.5)_inset,0_-6px_12px_rgba(0,0,0,0.18)_inset,0_12px_30px_-8px_rgba(201,162,76,0.55)]
+            <a
+              href="#vortan-oficina"
+              className="inline-flex items-center justify-center rounded-full px-[26px] py-[15px] text-[13.5px] font-semibold text-[#241804] bg-gold-metal
+                shadow-[0_1px_0_rgba(255,255,255,0.5)_inset,0_-6px_12px_rgba(0,0,0,0.18)_inset,0_12px_30px_-8px_rgba(217,149,0,0.55)]
                 transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)]
                 hover:-translate-y-px hover:scale-[1.015]
-                hover:shadow-[0_1px_0_rgba(255,255,255,0.6)_inset,0_-6px_12px_rgba(0,0,0,0.16)_inset,0_16px_38px_-8px_rgba(201,162,76,0.7)]"
+                hover:shadow-[0_1px_0_rgba(255,255,255,0.6)_inset,0_-6px_12px_rgba(0,0,0,0.16)_inset,0_16px_38px_-8px_rgba(217,149,0,0.7)]"
             >
               {hero.primaryCta}
-            </button>
-            <button
-              type="button"
-              className="rounded-full px-[26px] py-[15px] text-[13.5px] font-medium text-smoke-100 border border-white/[0.14] bg-white/[0.02] hover:border-gold-300/55 hover:bg-white/[0.05] hover:-translate-y-px transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)]"
+            </a>
+            <a
+              href="https://wa.me/5527996126147?text=Ol%C3%A1%2C%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20da%20Vortan%20Oficina."
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center justify-center rounded-full px-[26px] py-[15px] text-[13.5px] font-medium text-smoke-100 border border-white/[0.14] bg-white/[0.02] hover:border-gold-300/55 hover:bg-white/[0.05] hover:-translate-y-px transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)]"
             >
               {hero.secondaryCta}
-            </button>
+            </a>
           </motion.div>
 
           <motion.div

@@ -1,6 +1,8 @@
-# Vortan Systems — Hero
+# Vortan Systems — Landing Page
 
-Hero premium em React + Vite + Tailwind CSS + Framer Motion, sem Three.js/WebGL. Toda a animação usa apenas `transform`, `opacity` e `blur`.
+Landing page completa em React + Vite + Tailwind CSS + Framer Motion, sem Three.js/WebGL/Canvas/Lottie. Toda a animação usa apenas `transform`, `opacity` e `blur`.
+
+O Hero (aprovado previamente) foi mantido 100% intacto — layout, cores, tipografia e animações — e serve de Design System para todas as novas seções.
 
 ## Rodar localmente
 
@@ -23,21 +25,43 @@ npm run preview
 ```
 src/
   components/
-    Header.jsx          -> header transparente com logo, menu e CTA dourado
-    Hero.jsx             -> coluna esquerda (título, copy, CTAs, badges) + slot do visual
-    HeroVisual.jsx        -> orquestra notebook + cards + partículas
-    Notebook.jsx          -> laptop realista com tilt de mouse (spring, GPU-only)
-    DashboardScreen.jsx   -> UI do Dashboard Vortan Oficina exibida na tela
-    EscapingCards.jsx     -> posicionamento dos 3 cards flutuantes (profundidade/rotação)
-    FloatingCard.jsx      -> shell reutilizável de "vidro" para qualquer card flutuante
-    GoldParticles.jsx     -> partículas douradas ambiente, CSS puro
+    Header.jsx             -> header fixo com a logo oficial, menu e CTA dourado
+    Hero.jsx                -> [INTOCADO] coluna esquerda + slot do visual
+    HeroVisual.jsx           -> [INTOCADO] orquestra notebook + cards + partículas
+    Notebook.jsx             -> [INTOCADO] laptop com tilt de mouse (spring, GPU-only)
+    DashboardScreen.jsx      -> [INTOCADO] UI do Dashboard Vortan Oficina
+    EscapingCards.jsx        -> [INTOCADO] cards flutuantes do Hero
+    FloatingCard.jsx         -> [INTOCADO] shell de vidro reutilizável
+    GoldParticles.jsx        -> [INTOCADO] partículas douradas ambiente
+    sections/
+      About.jsx              -> Sobre a Vortan Systems
+      Solutions.jsx          -> Soluções + showcase da Vortan Oficina (reusa Notebook)
+      SystemShowcase.jsx     -> Ordens, Clientes, Veículos, Financeiro, WhatsApp, Relatórios
+      Benefits.jsx           -> Benefícios em bento grid assimétrico
+      HowItWorks.jsx         -> Como funciona (timeline numerada)
+      FinalCTA.jsx           -> CTA final premium
+      Footer.jsx             -> Rodapé com logo, navegação e contato
+    ui/
+      Reveal.jsx             -> wrapper de entrada por scroll (mesma curva de easing do Hero)
+      Eyebrow.jsx            -> label superior com ponto dourado pulsante
+      Buttons.jsx            -> GoldButton / GhostButton (mesmos estilos do Hero/Header)
+      Icons.jsx              -> conjunto de ícones de linha compartilhado
   data/
-    heroContent.js        -> todo o copy e os dados mockados do dashboard/cards
+    heroContent.js           -> [INTOCADO] copy e dados do Hero
+    siteContent.js           -> copy e dados de todas as demais seções
+public/
+  vortan-oficina-logo.png    -> logo oficial enviada (recortada, fundo transparente)
 ```
 
 ## Personalização rápida
 
 - Cores/tokens: `tailwind.config.js` (paleta `gold`, `smoke`, `void`, `panel`).
-- Textos: `src/data/heroContent.js`.
-- Intensidade do tilt do notebook: constantes em `Notebook.jsx` (`px * 10`, `py * 8`).
-- Velocidade de flutuação dos cards: keyframes `drift` / `driftSlow` em `tailwind.config.js`.
+- Copy de todas as seções (exceto Hero): `src/data/siteContent.js`.
+- Links de contato (WhatsApp/Instagram/Email/Site) no rodapé: `footer.contacts` em `siteContent.js`.
+
+
+## Ajustes aplicados
+
+- Logo oficial configurada como `public/vortan-systems-logo.png`.
+- CTAs principais com navegação/WhatsApp configurados.
+- WhatsApp atualizado para `(27) 99612-6147`.

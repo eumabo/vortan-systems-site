@@ -58,7 +58,7 @@ function ApprovedBadge() {
   return (
     <motion.div
       className="absolute -top-2.5 -right-2.5 flex items-center gap-[4px] pl-[7px] pr-[9px] py-[4px] rounded-full
-        bg-gradient-to-b from-gold-100 to-gold-500 shadow-[0_4px_14px_-4px_rgba(201,162,76,0.7),0_0_0_1px_rgba(255,255,255,0.25)_inset]"
+        bg-gradient-to-b from-gold-100 to-gold-500 shadow-[0_4px_14px_-4px_rgba(217,149,0,0.7),0_0_0_1px_rgba(255,255,255,0.25)_inset]"
       initial={{ opacity: 0, scale: 0.6, y: -4 }}
       animate={
         shouldReduceMotion
@@ -95,7 +95,7 @@ function BudgetCard() {
         <p className="text-[9px] font-mono tracking-wide text-smoke-300">{d.title}</p>
         <motion.span
           className="w-1.5 h-1.5 rounded-full bg-gold-300"
-          animate={{ boxShadow: ['0 0 6px 1px rgba(224,190,121,0.6)', '0 0 10px 3px rgba(224,190,121,0.85)', '0 0 6px 1px rgba(224,190,121,0.6)'] }}
+          animate={{ boxShadow: ['0 0 6px 1px rgba(255,204,51,0.6)', '0 0 10px 3px rgba(255,204,51,0.85)', '0 0 6px 1px rgba(255,204,51,0.6)'] }}
           transition={{ duration: 2.8, repeat: Infinity, ease: 'easeInOut' }}
         />
       </div>
@@ -153,7 +153,7 @@ function FinanceCard() {
       <p className="text-[18px] font-semibold text-gold-metal mb-[5px]">{d.value}</p>
       <div className="flex items-center gap-[5px]">
         <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
-          <path d="M2 8L5 5L7 7L10 3" stroke="#E0BE79" strokeWidth="1.4" strokeLinecap="round" />
+          <path d="M2 8L5 5L7 7L10 3" stroke="#FFCC33" strokeWidth="1.4" strokeLinecap="round" />
         </svg>
         <span className="text-[10px] text-gold-300">{d.trend}</span>
       </div>
